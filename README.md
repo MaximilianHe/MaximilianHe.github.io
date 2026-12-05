@@ -10,7 +10,7 @@ Plain HTML: no build step. Push to `main` and the site updates in about a minute
 |---|---|
 | Profile, news, publications | Edit `index.html` |
 | CV | Export PDF from Overleaf, overwrite `cv.pdf`, push |
-| Photo | Replace `photo.jpg` (square works best) |
+| Photo | Replace `photo.jpeg` (square works best) |
 | Blog post | See below |
 
 ## Adding a blog post
