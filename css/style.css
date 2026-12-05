@@ -1,0 +1,53 @@
+body {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 10px;
+}
+
+.sidebar p,
+.sidebar dd {
+  margin-bottom: 4px;
+}
+
+.content {
+  text-align: justify;
+  padding-bottom: 120px;
+}
+
+.content h2 {
+  margin-top: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 4px;
+}
+
+.date {
+  color: #777;
+  font-variant-numeric: tabular-nums;
+}
+
+.post {
+  margin-bottom: 22px;
+}
+
+.post-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.post-abstract {
+  margin: 4px 0 0 0;
+}
+
+.credit {
+  color: #b5bec9;
+  font-size: 0.8em;
+  float: right;
+  margin: 20px;
+}

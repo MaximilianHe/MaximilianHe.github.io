@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!--
+    Plain-Academic by Vasilios Mavroudis
+    Released under the Simplified BSD License/FreeBSD (2-clause) License.
+    https://github.com/mavroudisv/plain-academic
+-->
+
+<html lang="en">
+
+<head>
+  <title>Blog &ndash; Maximilian Hemmann</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+  <link href="https://fonts.googleapis.com/css?family=Oswald:700" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-inverse navbar-static-top" role="navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="main-nav">
+        <ul class="nav navbar-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.pdf">CV</a></li>
+          <li class="active"><a href="blog.html">Blog</a></li>
+          <!-- <li><a href="projects.html">Projects</a></li> -->
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8 col-md-offset-2 content">
+
+        <h2>Blog</h2>
+        <p>Longer notes, written in LaTeX. Click a title to read the PDF.</p>
+
+        <!--
+          To add a post:
+            1. Put the compiled PDF in blog/ (e.g. blog/2027-01-my-post.pdf)
+            2. Copy the <div class="post"> block below, newest on top.
+        -->
+
+        <div class="post">
+          <div class="post-title"><a href="blog/2026-12-hello-world.pdf">Hello, World</a></div>
+          <span class="date">05.12.2026</span>
+          <p class="post-abstract">An example post showing how the LaTeX &rarr; PDF blog works. Replace or delete it.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <a class="credit" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a>
+
+</body>
+
+</html>
